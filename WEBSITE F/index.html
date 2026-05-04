@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHRISYS — Arcel Christopher De Villa</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <nav class="nav">
+    <span class="nav-logo">CHRISYS</span>
+    <div class="nav-links">
+      <button class="nav-btn" id="btn-skills" onclick="togglePanel('skills')" aria-expanded="false">
+        Skills
+        <svg id="icon-skills" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </button>
+      <button class="nav-btn" id="btn-contact" onclick="togglePanel('contact')" aria-expanded="false">
+        Contact
+        <svg id="icon-contact" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="dropdown-panel" id="panel-skills">
+    <div class="dropdown-content">
+      <h2 class="skills-title">Skills</h2>
+      <ul class="skills-list">
+        <li><strong>Responsive Design:</strong> Ensure your site works well on mobile, tablet, and desktop by learning responsive layout techniques.</li>
+        <li><strong>Content Creation:</strong> Write clear, engaging text and create or source high-quality images/videos that align with your site's purpose.</li>
+        <li><strong>Design Sense:</strong> Understand basic principles of typography, color theory, and layout to make your site visually appealing and easy to navigate.</li>
+        <li><strong>Project Management:</strong> Plan your site's structure, set timelines, and prioritize tasks to ensure smooth development and maintenance.</li>
+        <li><strong>Communication:</strong> If working with others (developers, designers), communicate your vision clearly and collaborate effectively.</li>
+        <li><strong>Problem-Solving:</strong> Troubleshoot issues like broken links, loading errors, or compatibility problems as they arise.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="dropdown-panel" id="panel-contact">
+    <div class="dropdown-content">
+      <div class="contact-section">
+        <img
+          src="contact.jpg"
+          alt="Arcel Christopher De Villa"
+          class="contact-photo-circle"
+          crossorigin="anonymous"
+        />
+        <div class="contact-details">
+          <h2>Contact Information</h2>
+
+          <div class="contact-item">
+            <div class="contact-item-row">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13 19.79 19.79 0 0 1 1.61 4.4 2 2 0 0 1 3.6 2.21h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Phone</span>
+            </div>
+            <span class="contact-value">09356279647</span>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-row">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <span>Email</span>
+            </div>
+            <span class="contact-value">arcelbuds@gmail.com</span>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-row">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+              <span>Facebook</span>
+            </div>
+            <span class="contact-value">Arcel Christopher De Villa</span>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-row">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+              </svg>
+              <span>Instagram</span>
+            </div>
+            <span class="contact-value">arceldevilla</span>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-row">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.87a8.18 8.18 0 0 0 4.78 1.52V7a4.85 4.85 0 0 1-1.01-.31z"/>
+              </svg>
+              <span>TikTok</span>
+            </div>
+            <span class="contact-value">Arcel De Villa</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="slides-container" id="slides-container">
+
+    <button class="slide-arrow left" onclick="changeSlide(-1)" aria-label="Previous slide">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+
+    <div class="slides-wrapper" id="slides-wrapper">
+
+      <div class="slide hero-slide">
+        <div class="hero-text">
+          <p class="hero-greeting">Hi, My name is</p>
+          <h1 class="hero-name">ARCEL CHRISTOPHER DE VILLA</h1>
+          <p class="hero-tagline">
+            "A creative and technical specialist who designs, builds, and maintains
+            scalable web platforms for diverse user needs."
+          </p>
+          <button class="hero-btn" onclick="goToSlide(1)">Learn More About Me</button>
+        </div>
+        <img
+          src="profilehomepage.jpg"
+          alt="Arcel Christopher De Villa"
+          class="hero-photo"
+          crossorigin="anonymous"
+        />
+      </div>
+
+<div class="slide">
+  <h2 class="section-title">Personal Information</h2>
+  <div class="personal-top">
+    <img
+      src="contact.jpg"
+      alt="Arcel Christopher De Villa"
+      class="personal-photo"
+      crossorigin="anonymous"
+    />
+    <div class="personal-info-grid">
+      <p class="info-item"><span class="info-label">Name:</span> De Villa, Arcel Christopher A.</p>
+      <p class="info-item"><span class="info-label">Occupational:</span> Student</p>
+      <p class="info-item"><span class="info-label">Gender:</span> Male</p>
+      <p class="info-item"><span class="info-label">Civil Status:</span> Single</p>
+      <p class="info-item"><span class="info-label">Date of Birth:</span> December 16, 2004</p>
+      <p class="info-item"><span class="info-label">Place of Birth:</span> Anus, San Jose, Batangas</p>
+      <p class="info-item"><span class="info-label">Address:</span> Anus, San Jose, Batangas</p>
+      <p class="info-item"><span class="info-label">Citizenship:</span> Filipino</p>
+      <p class="info-item"><span class="info-label">Age:</span> 21</p>
+      <p class="info-item"><span class="info-label">Religion:</span> Catholic</p>
+    </div>
+  </div>
+  <div class="swp-grid">
+    <div class="swp-col">
+      <h3>Strengths</h3>
+      <ul>
+        <li>Effective Time Management</li>
+        <li>Strong Team Player</li>
+        <li>Problem-Solving Skills</li>
+        <li>Reliable Employee</li>
+        <li>Open to Feedback</li>
+      </ul>
+    </div>
+    <div class="swp-col">
+      <h3>Weaknesses</h3>
+      <ul>
+        <li>Less Confident in Leading Projects</li>
+        <li>Difficulty Delegating Task</li>
+        <li>Tends to Overthink</li>
+        <li>Tends to Stick to Familiar Methods</li>
+        <li>Hesitant to Speak Up</li>
+      </ul>
+    </div>
+    <div class="swp-col">
+      <h3>Projects</h3>
+      <div class="projects-row">
+        <img src="phyton.webp" alt="Python" class="project-icon" crossorigin="anonymous" />
+        <img src="C++.png" alt="C++" class="project-icon" crossorigin="anonymous" />
+        <img src="cisco.webp" alt="Cisco" class="project-icon" crossorigin="anonymous" />
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="slide">
+  <h2 class="section-title" style="color: #000; font-size: 2rem; font-weight: bold;">SCHOOL BACKGROUND</h2>
+  <div class="school-list">
+
+    <div class="school-item" style="display: flex; align-items: center; margin-bottom: 40px;">
+      <img src="TES.webp"
+           alt="Tugtug Elementary School" 
+           class="school-logo"
+           style="width: 100px; height: 100px; object-fit: cover; margin-right: 24px; background: #fff; border-radius: 8px;"
+           crossorigin="anonymous"
+           onerror="this.style.display='none'" />
+      <div class="school-info" style="color: #000;">
+        <div style="font-weight: bold; font-size: 1.25rem;">Tugtug Elementary School</div>
+        <div style="font-size: 1.1rem;">Graduate School Year 2016-2017</div>
+      </div>
+    </div>
+
+    <div class="school-item" style="display: flex; align-items: center; margin-bottom: 40px;">
+      <img src="LALAYAT.webp"
+           alt="Dr. Bonifacio A. Masilungan Integrated National High School" 
+           class="school-logo"
+           style="width: 100px; height: 100px; object-fit: cover; margin-right: 24px; background: #fff; border-radius: 8px;"
+           crossorigin="anonymous"
+           onerror="this.style.display='none'" />
+      <div class="school-info" style="color: #000;">
+        <div style="font-weight: bold; font-size: 1.2rem;">Dr. Bonifacio A. Masilungan Integrated National High School</div>
+        <div style="font-size: 1.1rem;">Junior High Graduate School Year 2020-2021</div>
+        <div style="font-size: 1.1rem;">TVL Track ICT</div>
+        <div style="font-size: 1.1rem;">Senior High Graduate School Year Graduate 2022-2023</div>
+      </div>
+    </div>
+
+    <div class="school-item" style="display: flex; align-items: center;">
+      <img src="BSU.webp"
+           alt="Batangas State University" 
+           class="school-logo"
+           style="width: 100px; height: 100px; object-fit: cover; margin-right: 24px; background: #fff; border-radius: 8px;"
+           crossorigin="anonymous"
+           onerror="this.style.display='none'" />
+      <div class="school-info" style="color: #000;">
+        <div style="font-weight: bold; font-size: 1.2rem;">Batangas State University - Lipa Campus</div>
+        <div style="font-size: 1.1rem;">Bachelor of Computer Engineering Technology</div>
+        <div style="font-size: 1.1rem;">2nd Year Students</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="slide">
+  <h2 class="section-title">Certificate and Achievements</h2>
+  <div class="cert-grid">
+    <!-- Top row -->
+    <img src="ELEM.jpg" alt="Elementary Certificate" class="cert-img" crossorigin="anonymous" />
+    <img src="G10.jpg" alt="Grade 10 Certificate" class="cert-img" crossorigin="anonymous" />
+    <img src="G12.jpg" alt="Grade 12 Certificate" class="cert-img" crossorigin="anonymous" />
+    
+    <!-- Bottom row -->
+    <img src="OSH.jpg" alt="OSH Certificate" class="cert-img" crossorigin="anonymous" />
+    <img src="CISCO.png" alt="Cisco Certificate" class="cert-img" crossorigin="anonymous" />
+    <img src="IMMERSION.jpg" alt="Work Immersion Award" class="cert-img" crossorigin="anonymous" />
+  </div>
+</div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <button class="slide-arrow right" onclick="changeSlide(1)" aria-label="Next slide">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+  </div>
+
+  
+  <div class="slides-scrollbar" id="scrollbar">
+    <div class="scrollbar-track" onclick="goToSlide(0)">
+      <div class="scrollbar-thumb active" id="thumb-0"></div>
+    </div>
+    <div class="scrollbar-track" onclick="goToSlide(1)">
+      <div class="scrollbar-thumb" id="thumb-1"></div>
+    </div>
+    <div class="scrollbar-track" onclick="goToSlide(2)">
+      <div class="scrollbar-thumb" id="thumb-2"></div>
+    </div>
+    <div class="scrollbar-track" onclick="goToSlide(3)">
+      <div class="scrollbar-thumb" id="thumb-3"></div>
+    </div>
+  </div>
+
+ 
+  <footer class="footer">
+    <div class="footer-icons">
+      <button class="footer-icon-btn" aria-label="Browser">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <circle cx="12" cy="12" r="4"/>
+          <line x1="21.17" y1="8" x2="11.99" y2="8"/>
+          <line x1="3.95" y1="6.06" x2="8.54" y2="14"/>
+          <line x1="10.88" y1="21.94" x2="15.46" y2="14"/>
+        </svg>
+      </button>
+      <a href="https://www.facebook.com/ArcelChristopherDeVilla"
+         target="_blank" rel="noopener noreferrer"
+         class="footer-icon-btn" aria-label="Facebook">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+        </svg>
+      </a>
+      <a href="mailto:arcelbuds@gmail.com" class="footer-icon-btn" aria-label="Email">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="20" height="16" rx="2"/>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+        </svg>
+      </a>
+    </div>
+    <span class="footer-copy">&copy; All rights reserved to Arcel Christopher A. De Villa</span>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
